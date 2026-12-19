@@ -97,6 +97,35 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Ravelin Agentic Access](https://apis.io/agentic-access/ravelin/ravelin-agentic-access/)
 
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [AuthenticateRequest](https://apis.io/schemas/ravelin/ravelin-authenticate-request/)
+- [AuthenticateResponse](https://apis.io/schemas/ravelin/ravelin-authenticate-response/)
+- [CheckoutRequest](https://apis.io/schemas/ravelin/ravelin-checkout-request/)
+- [ConnectRequest](https://apis.io/schemas/ravelin/ravelin-connect-request/)
+- [CustomerLabelRequest](https://apis.io/schemas/ravelin/ravelin-customer-label-request/)
+- [CustomerRequest](https://apis.io/schemas/ravelin/ravelin-customer-request/)
+- [DecisionResponse](https://apis.io/schemas/ravelin/ravelin-decision-response/)
+- [DisputeRequest](https://apis.io/schemas/ravelin/ravelin-dispute-request/)
+- [LoginRequest](https://apis.io/schemas/ravelin/ravelin-login-request/)
+- [PaymentMethodRequest](https://apis.io/schemas/ravelin/ravelin-payment-method-request/)
+- [PayoutRequest](https://apis.io/schemas/ravelin/ravelin-payout-request/)
+- [ReclaimRequest](https://apis.io/schemas/ravelin/ravelin-reclaim-request/)
+- [RefundRequest](https://apis.io/schemas/ravelin/ravelin-refund-request/)
+- [RegistrationRequest](https://apis.io/schemas/ravelin/ravelin-registration-request/)
+- [SupplierLabelRequest](https://apis.io/schemas/ravelin/ravelin-supplier-label-request/)
+- [SupplierRequest](https://apis.io/schemas/ravelin/ravelin-supplier-request/)
+- [TransactionRequest](https://apis.io/schemas/ravelin/ravelin-transaction-request/)
+- [VoucherRequest](https://apis.io/schemas/ravelin/ravelin-voucher-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ravelin Context](https://apis.io/jsonld/ravelin/ravelin-context/)
+
 #### Collections (14)
 
 Postman and Open Collection request collections.
@@ -116,6 +145,12 @@ Postman and Open Collection request collections.
 - [Ravelin Server 3D Secure Transactions API](https://apis.io/collections/ravelin/open-ravelin-transactions-api/)
 - [Ravelin Server 3D Secure Vouchers API](https://apis.io/collections/ravelin/open-ravelin-vouchers-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ravelin API Rules](https://apis.io/rules/ravelin/ravelin-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -124,35 +159,41 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Ravelin Domain Security](https://apis.io/security/ravelin/ravelin-domain-security/)
 - [Ravelin Vulnerability Disclosure](https://apis.io/security/ravelin/ravelin-vulnerability-disclosure/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Ravelin Rate Limits](https://apis.io/rate-limits/ravelin/ravelin-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.ravelin.com/)
 - [Documentation](https://developer.ravelin.com/merchant/)
+- [Getting started](https://developer.ravelin.com/merchant/guides/payment-fraud-integration/getting-started/)
 - [Pricing](https://www.ravelin.com/contact-us)
 - [Support](https://support.ravelin.com/)
 - [Changelog](https://updates.ravelin.com/en)
 - [Blog](https://www.ravelin.com/blog)
 - [Compliance](https://www.ravelin.com/)
-- [Terms of service](https://www.ravelin.com/legal/terms-of-service)
-- [Privacy policy](https://www.ravelin.com/legal/privacy-policy)
+- [Privacy policy](https://www.ravelin.com/privacy-notice)
 - [GitHub](https://github.com/unravelin)
 
 ## API Evangelist rating
 
-**Kin Score 36.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 50.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Discoverability | 73.2 |
+| Contract quality | 55.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 61.9 |
-| Access clarity | 25.0 |
+| Access clarity | 21.3 |
 
-**Agent readiness 24.4** — agent-aware
+**Agent readiness 28.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -162,7 +203,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -175,6 +216,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 19.2** — Payments
 
